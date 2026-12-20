@@ -30,12 +30,7 @@ of publications.
 
 If you need help, find a bug, or want to give me advice or feedback, please contact me!
 
-## Repository mirrors
-
-This repository is mirrored on both GitLab and GitHub. You can access it via the following links:
-
-- **GitLab**: [https://gitlab.com/maximelenormand/coauthorship-network](https://gitlab.com/maximelenormand/coauthorship-network)  
-- **GitHub**: [https://github.com/maximelenormand/coauthorship-network](https://github.com/maximelenormand/coauthorship-network)  
+## Software Heritage
 
 The repository is archived in Software Heritage:
 
