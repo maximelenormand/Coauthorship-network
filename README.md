@@ -32,7 +32,7 @@ If you need help, find a bug, or want to give me advice or feedback, please cont
 
 ## Software Heritage
 
-The repository is archived in Software Heritage:
+This repository is archived on Software Heritage:
 
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/maximelenormand/coauthorship-network/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/maximelenormand/coauthorship-network)
 
